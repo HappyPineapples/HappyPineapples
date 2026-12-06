@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @HappyPineapples!
-- 👀 I’m interested making robots
+I am @HappyPineapples. I like robots and computers :-)
 
 
 <!---
